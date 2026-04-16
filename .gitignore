@@ -1,0 +1,5 @@
+﻿CreditCardWeb/.env
+CreditCardWeb/venv/
+CreditCardWeb/__pycache__/
+CreditCardWeb/instance/
+*.pyc
